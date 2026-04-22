@@ -1,6 +1,6 @@
 'use client'
 import dynamic from 'next/dynamic';
-import { navItems } from "@/data";
+import { navItems, showcaseProjects } from "@/data";
 
 import Hero from "@/components/Hero";
 import Footer from "@/components/Footer";
@@ -8,6 +8,8 @@ import Clients from "@/components/Clients";
 import Approach from "@/components/Approach";
 import Experience from "@/components/Experience";
 import RecentProjects from "@/components/RecentProjects";
+import ProjectShowcase from "@/components/ProjectShowcase";
+import DatabaseSection from "@/components/DatabaseSection";
 import { FloatingNav } from "@/components/ui/FloatingNavbar";
 
 // Dynamically import Grid with SSR disabled
@@ -21,7 +23,8 @@ const Home = () => {
         <Hero />
           <Grid />
         <RecentProjects />
-      
+        <ProjectShowcase projects={showcaseProjects} />
+        <DatabaseSection />
         <Experience />
           <Clients />
       

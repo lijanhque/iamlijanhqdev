@@ -238,3 +238,36 @@ export const socialMedia = [
     img: "/link.svg",
   },
 ];
+
+export const showcaseProjects = [
+  {
+    id: "1",
+    title: "AI-Powered Email Marketing Platform",
+    description: "End-to-end email marketing automation with AI-driven personalization and advanced analytics.",
+    image: "/projects/email-platform.jpg",
+    technologies: ["React", "Node.js", "PostgreSQL", "Stripe"],
+    projectUrl: "https://example.com/project1",
+    featured: true,
+    order: 1,
+  },
+  {
+    id: "2",
+    title: "E-Commerce Analytics Dashboard",
+    description: "Real-time analytics dashboard for multi-vendor e-commerce platforms with conversion tracking.",
+    image: "/projects/analytics-dashboard.jpg",
+    technologies: ["Next.js", "TypeScript", "MongoDB", "Chart.js"],
+    projectUrl: "https://example.com/project2",
+    featured: true,
+    order: 2,
+  },
+  {
+    id: "3",
+    title: "CRM System with Integration",
+    description: "Comprehensive customer relationship management system with Salesforce and HubSpot integrations.",
+    image: "/projects/crm-system.jpg",
+    technologies: ["Next.js", "Supabase", "React", "Tailwind"],
+    projectUrl: "https://example.com/project3",
+    featured: true,
+    order: 3,
+  },
+];
