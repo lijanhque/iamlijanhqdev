@@ -17,7 +17,7 @@
     "@supabase/supabase-js": "^2.104.0",
     "@tabler/icons-react": "^3.1.0",
     "@types/three": "^0.163.0",
-    "axios": "^1.15.2",
+    "axios": "^1.16.0",
     "caniuse-lite": "^1.0.30001686",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.0",
